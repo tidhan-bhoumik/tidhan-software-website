@@ -1,0 +1,11 @@
+{
+ "name": "Ironworks",
+ "description": "Dark centered header, banner split into text and photo. Graphite and safety yellow.",
+ "primary": "#3b4a54",
+ "accent": "#f2b600",
+ "fonts": "archivo",
+ "header": "center",
+ "hero": "split",
+ "cats": "tiles",
+ "head_bg": "#1f2529"
+}

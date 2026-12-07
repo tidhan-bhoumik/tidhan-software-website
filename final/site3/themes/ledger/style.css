@@ -1,0 +1,7 @@
+:root{--ink:#16202c;--paper:#eef1f5;--line:#d3d9e1;--r:3px;--on-accent:#fff;--head-bg:#fff;--head-fg:#16202c;--nav-hover:#153e75}
+.topbar{background:var(--primary)}
+.slide-text h1,.slide-text h2{font-size:clamp(1.9rem,4.2vw,3.1rem);max-width:20ch}
+h1{font-size:clamp(1.8rem,3.6vw,2.5rem)}
+h2{font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.brand{font-size:1.35rem}
+.cta{background:var(--primary)}

@@ -1,0 +1,12 @@
+Options -Indexes
+RewriteEngine On
+RewriteRule ^admin/?$ admin.php [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php?r=$1 [QSA,L]
+<FilesMatch "^(config|core)\.php$">
+  Require all denied
+</FilesMatch>
+<FilesMatch "\.lock$">
+  Require all denied
+</FilesMatch>

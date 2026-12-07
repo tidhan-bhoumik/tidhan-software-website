@@ -1,0 +1,11 @@
+{
+ "name": "Foundry",
+ "description": "Clean and direct. Logo left, full-width banner, product tiles. Teal and amber.",
+ "primary": "#1d5c68",
+ "accent": "#e0a31b",
+ "fonts": "barlow",
+ "header": "left",
+ "hero": "full",
+ "cats": "tiles",
+ "head_bg": "#ffffff"
+}

@@ -1,0 +1,11 @@
+{
+ "name": "Ledger",
+ "description": "Trading-house feel. Banner split in two, categories as a clean list. Navy and red.",
+ "primary": "#153e75",
+ "accent": "#c8102e",
+ "fonts": "serif",
+ "header": "left",
+ "hero": "split",
+ "cats": "rows",
+ "head_bg": "#ffffff"
+}

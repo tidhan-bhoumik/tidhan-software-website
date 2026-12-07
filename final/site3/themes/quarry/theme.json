@@ -1,0 +1,11 @@
+{
+ "name": "Quarry",
+ "description": "Centered logo with a bold top edge, full-width banner, category list. Deep green and burnt orange.",
+ "primary": "#1f4d3a",
+ "accent": "#c76b1a",
+ "fonts": "plex",
+ "header": "center",
+ "hero": "full",
+ "cats": "rows",
+ "head_bg": "#ffffff"
+}
